@@ -35,7 +35,7 @@ SS DYNAMIC FIX INVOICE AND RECEIPT
             background-image: 
                 radial-gradient(rgba(220, 38, 38, 0.12) 1px, transparent 0),
                 linear-gradient(to bottom, rgba(13, 13, 13, 0.88), rgba(13, 13, 13, 0.98));
-            background-size: 28px 28px, 100% 100%;
+            background-size: 595px 842px, 100% 100%;
             background-attachment: fixed;
         }
 
