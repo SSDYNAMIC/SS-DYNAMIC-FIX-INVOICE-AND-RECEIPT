@@ -438,8 +438,8 @@ SS DYNAMIC FIX INVOICE AND RECEIPT
                             <!-- Left: Bank Transfer & Warranty -->
                             <div class="w-1/2 text-[10px] text-gray-600 space-y-1 bg-gray-50 p-3 rounded-lg border border-gray-200">
                                 <p class="font-bold text-gray-900 uppercase tracking-wider text-[9px] border-b border-gray-200 pb-1 mb-1">Official Payment &amp; Bank Details</p>
-                                <p><span class="font-semibold text-gray-700">Bank:</span> <span id="prevBankName">Maybank / Bank Islam</span></p>
-                                <p><span class="font-semibold text-gray-700">Account No:</span> <span id="prevBankAcc" class="font-mono font-bold text-gray-900">5540-XXXX-XXXX</span></p>
+                                <p><span class="font-semibold text-gray-700">Bank:</span> <span id="prevBankName">CIMB BANK</span></p>
+                                <p><span class="font-semibold text-gray-700">Account No:</span> <span id="prevBankAcc" class="font-mono font-bold text-gray-900">8008-XX-XXXX</span></p>
                                 <p><span class="font-semibold text-gray-700">Holder:</span> <span id="prevBankHolder">SS DYNAMIC TELECOMMUNICATION</span></p>
                                 <p class="pt-1"><span class="font-semibold text-gray-700">Warranty Coverage:</span> <span id="prevWarranty" class="font-bold text-red-600">30 Days Warranty</span></p>
                             </div>
